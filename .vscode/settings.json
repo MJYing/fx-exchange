@@ -1,0 +1,6 @@
+{
+  "terminal.integrated.env.windows": {
+    "JAVA_HOME": "D:\\app\\JAVA\\jdk\\jdk21",
+    "PATH": "D:\\app\\JAVA\\jdk\\jdk21\\bin;${env:PATH}"
+  }
+}
